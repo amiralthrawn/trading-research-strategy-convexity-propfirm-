@@ -277,5 +277,3 @@ Même si un modèle concave peut être optimisé (gestion de la queue de distrib
 - **Options trading : theta decay vs gamma convexity**
 
 ---
-
-*Enzo - Trader Quantitatif |Telegram : (https://t.me/+cHa_7jWevWNkNTdk)
